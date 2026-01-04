@@ -1,0 +1,6 @@
+com/upiiz/cliente_api/ClienteApiApplication.class
+com/upiiz/cliente_api/repository/ClienteRepository.class
+com/upiiz/cliente_api/configuration/SwaggerConfig.class
+com/upiiz/cliente_api/controller/ClienteController.class
+com/upiiz/cliente_api/model/Cliente.class
+com/upiiz/cliente_api/dto/ApiResponse.class

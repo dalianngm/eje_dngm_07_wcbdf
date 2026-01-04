@@ -1,0 +1,6 @@
+/Users/naomigarcia/Documents/WEB CLIENT AND BACKEND DEVELOPMENT FRAMEWORKS/Ejercicio7/cliente-api/src/main/java/com/upiiz/cliente_api/ClienteApiApplication.java
+/Users/naomigarcia/Documents/WEB CLIENT AND BACKEND DEVELOPMENT FRAMEWORKS/Ejercicio7/cliente-api/src/main/java/com/upiiz/cliente_api/configuration/SwaggerConfig.java
+/Users/naomigarcia/Documents/WEB CLIENT AND BACKEND DEVELOPMENT FRAMEWORKS/Ejercicio7/cliente-api/src/main/java/com/upiiz/cliente_api/controller/ClienteController.java
+/Users/naomigarcia/Documents/WEB CLIENT AND BACKEND DEVELOPMENT FRAMEWORKS/Ejercicio7/cliente-api/src/main/java/com/upiiz/cliente_api/dto/ApiResponse.java
+/Users/naomigarcia/Documents/WEB CLIENT AND BACKEND DEVELOPMENT FRAMEWORKS/Ejercicio7/cliente-api/src/main/java/com/upiiz/cliente_api/model/Cliente.java
+/Users/naomigarcia/Documents/WEB CLIENT AND BACKEND DEVELOPMENT FRAMEWORKS/Ejercicio7/cliente-api/src/main/java/com/upiiz/cliente_api/repository/ClienteRepository.java
